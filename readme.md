@@ -1,16 +1,16 @@
-# 👋 Hi, I'm Vivek Yadav
+# Hi, I'm Vivek Kumar Yadav 👋
+🚀 Aspiring AI/ML Engineer | Python Developer | Generative AI Enthusiast
 
-Welcome to my GitHub profile! 🚀
-
-I'm a passionate **Software Developer / AI Enthusiast** who loves building real-world projects using **Python, AI, and Web Technologies**. I enjoy turning ideas into working products and constantly learning new tools and technologies.
+I'm passionate about building practical software solutions using Python, Machine Learning, Generative AI, and modern web technologies. I enjoy learning by building real-world projects and exploring how AI can solve practical problems.
 
 ---
 
 ## 👨‍💻 About Me
 
-* 🔭 Currently working on **AI-based automation & chatbot projects**
-* 🌱 Learning **Advanced Python, FastAPI, Machine Learning & Cloud**
-* 💡 Interested in **AI, Automation, Web Development, and APIs**
+* 🔭 Building AI/ML and Generative AI projects.**
+* 🌱 Learning Machine Learning, FastAPI, RAG, LLMs, and Agentic AI.**
+* 💡 Exploring technologies like Python, SQL, FastAPI, Streamlit, and LangChain**
+* 📊 Sharing my coding practice, experiments, and projects on GitHub and Kaggle.
 * 🎯 Goal: Build impactful tech solutions and grow as a full-stack AI developer
 
 ---
@@ -19,20 +19,25 @@ I'm a passionate **Software Developer / AI Enthusiast** who loves building real-
 
 **Languages & Tools:**
 
-* 🐍 Python
-* 🌐 HTML, CSS, JavaScript
-* ⚡ FastAPI, Streamlit
-* 🤖 Machine Learning / AI (Gemini API, Automation)
-* 🗄️ MySQL, SQLite
-* 🧰 Git & GitHub
+* 🐍 Programming: Python, SQL**
+* 🌐 Web Technologies: HTML, CSS, JavaScript**
+* ⚡ Frameworks: FastAPI, Streamlit**
+* 🤖 Machine Learning / AI (Gemini API, Automation)**
+* 🗄️ Databases: MySQL, SQLite**
+*  🧰 Tools: Git, GitHub, VS Code, Google Colab**
+*  📊 Data Libraries: NumPy, Pandas, Seaborn**
 
 ---
 
 ## 📌 Featured Projects
-
+* 🤖 Telecom Fault Assistant**
+  AI-powered project designed to assist with telecom network fault analysis and troubleshooting using Python and AI technologies.
+*👶 Baby Cry Voice Need Analyzer**
+  An AI-based application that analyzes baby cry audio and explores possible needs using machine learning techniques.
 * 🤖 **Auto-Reply AI Chatbot**
   AI-powered chatbot that reads incoming messages and generates smart replies automatically.
-
+* 📱 AI Content Detector**
+   A web-based application designed to analyze text and identify potentially AI-generated content.
 * 🌐 **Personal Portfolio (FastAPI)**
   A live portfolio showcasing my projects, resume, and skills.
 

@@ -54,7 +54,7 @@ I'm a passionate **Software Developer / AI Enthusiast** who loves building real-
 ## 🤝 Connect With Me
 
 * 💼 LinkedIn: https://www.linkedin.com/in/vivek-kumar-yadav-3a6b94257/
-* 🌐 Portfolio: https://codewithvivek.ai
+* 🌐 Portfolio: https://codex-vivek.github.io/
 * 📧 Email: codewithvivek.ai@gmail.com
 
 ---

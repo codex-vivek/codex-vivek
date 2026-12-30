@@ -30,9 +30,9 @@ I'm passionate about building practical software solutions using Python, Machine
 ---
 
 ## 📌 Featured Projects
-* 🤖 Telecom Fault Assistant**
-  AI-powered project designed to assist with telecom network fault analysis and troubleshooting using Python and AI technologies.** 
- *👶 Baby Cry Voice Need Analyzer**
+* 🤖 **Telecom Fault Assistant**
+  AI-powered project designed to assist with telecom network fault analysis and troubleshooting using Python and AI technologies** 
+*👶 **Baby Cry Voice Need Analyzer**
   An AI-based application that analyzes baby cry audio and explores possible needs using machine learning techniques.
 * 🤖 **Auto-Reply AI Chatbot**
   AI-powered chatbot that reads incoming messages and generates smart replies automatically.

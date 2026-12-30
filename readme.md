@@ -43,6 +43,7 @@ I'm passionate about building practical software solutions using Python, Machine
   Python scripts for Excel automation, email alerts, and productivity tools.
 
 *(More projects coming soon!)*
+🚀 *Continuously building, learning, and exploring AI/ML and Generative AI.*
 
 ---
 
@@ -59,7 +60,7 @@ I'm passionate about building practical software solutions using Python, Machine
 * 💼 LinkedIn: https://www.linkedin.com/in/vivek-kumar-yadav-3a6b94257/
 * 🌐 Portfolio: https://codex-vivek.github.io/
 * 📧 Email: codewithvivek.ai@gmail.com
-
+* 📊 Kaggle: https://www.kaggle.com/codewithvivek07
 ---
 
 ⭐ If you like my work, consider giving a star to my repositories!
